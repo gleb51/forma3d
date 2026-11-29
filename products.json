@@ -29,7 +29,7 @@
       "white",
       "black"
     ],
-    "hidden": false
+    "hidden": true
   },
   {
     "id": "spiral",
