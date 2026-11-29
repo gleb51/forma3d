@@ -110,5 +110,21 @@
     "hidden": false,
     "image": "assets/item-9bfa6417-d3e4-4b9c-b278-3d62e8e343c2-1795971841194.jpg",
     "model": ""
+  },
+  {
+    "id": "item-5e596161-2d39-415d-84dd-b9a205585001",
+    "name": "Ваза «Элегантная»",
+    "category": "decor",
+    "type": "Ваза",
+    "description": "",
+    "dimensions": "74 на 74 на 195 мм",
+    "price": 690,
+    "colors": [
+      "white",
+      "black"
+    ],
+    "hidden": false,
+    "image": "assets/item-5e596161-2d39-415d-84dd-b9a205585001-1795976371581.jpg",
+    "model": ""
   }
 ]
