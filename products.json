@@ -142,5 +142,21 @@
     "hidden": false,
     "image": "assets/item-69af7b53-d864-47b0-b69e-eacf4f95236e-1795978865501.jpg",
     "model": ""
+  },
+  {
+    "id": "item-831f4e9c-b80f-4490-ba0d-bf6c033be362",
+    "name": "Ваза «спиральный цветок»",
+    "category": "vases",
+    "type": "Ваза",
+    "description": "Ваза «Спиральный цветок» от FORMA 3D — стильный акцент для современного интерьера. Лаконичная дизайнерская ваза с плавными спиральными гранями, созданная с помощью высокоточной 3D-печати",
+    "dimensions": "111 на 111 на 200 мм",
+    "price": 790,
+    "colors": [
+      "white",
+      "black"
+    ],
+    "hidden": false,
+    "image": "assets/item-831f4e9c-b80f-4490-ba0d-bf6c033be362-1796023922827.jpg",
+    "model": ""
   }
 ]
