@@ -82,17 +82,17 @@
   {
     "id": "item-06d7a6af-1807-41e0-86b4-6e35d8cf6fe5",
     "name": "Ваза «Фелиция»",
-    "category": "decor",
+    "category": "vases",
     "type": "Ваза",
     "description": "Ваза «Фелиция» от FORMA 3D — стильный интерьерный акцент, созданный с помощью современной 3D-печати.",
     "dimensions": "124 на 124 на 175",
-    "price": 690,
+    "price": 590,
     "colors": [
       "white",
       "black"
     ],
     "hidden": false,
-    "image": "assets/item-06d7a6af-1807-41e0-86b4-6e35d8cf6fe5-1795970944980.jpg",
+    "image": "assets/item-06d7a6af-1807-41e0-86b4-6e35d8cf6fe5-1796099038954.jpg",
     "model": ""
   },
   {
