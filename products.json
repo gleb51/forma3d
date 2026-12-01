@@ -174,5 +174,21 @@
     "hidden": false,
     "image": "assets/item-8cc7876a-c5e8-4e40-8b73-3da14ed5eca4-1796100340657.jpg",
     "model": ""
+  },
+  {
+    "id": "item-9039855a-51ad-4e13-b65f-ccf386ca9d5b",
+    "name": "Ваза «Элегантная»",
+    "category": "vases",
+    "type": "Ваза",
+    "description": "Белая ваза «Элегантная» с плавным спиральным рельефом и благородным глянцевым блеском станет стильным акцентом в гостиной, спальне, прихожей или рабочем кабинете.",
+    "dimensions": "74 на 74 на 195 мм",
+    "price": 590,
+    "colors": [
+      "white",
+      "black"
+    ],
+    "hidden": false,
+    "image": "assets/item-9039855a-51ad-4e13-b65f-ccf386ca9d5b-1796100770105.jpg",
+    "model": ""
   }
 ]
